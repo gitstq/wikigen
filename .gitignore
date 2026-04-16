@@ -1,0 +1,36 @@
+wikigen
+Wikipedia-style knowledge base builder for your personal notes.
+LLM-powered CLI tool.
+
+# Dev dependencies
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Test outputs
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local wiki output (user-generated, not source)
+wiki/
+
+# User-specific config and data (stored in ~/.wikigen/)
+# NOT committed — each user has their own
+*.env
+.env
