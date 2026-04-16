@@ -1,7 +1,3 @@
-wikigen
-Wikipedia-style knowledge base builder for your personal notes.
-LLM-powered CLI tool.
-
 # Dev dependencies
 .venv/
 venv/
